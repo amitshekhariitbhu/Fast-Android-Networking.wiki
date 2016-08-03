@@ -1,5 +1,3 @@
-# Using Fast Android Networking Library with RxJava
-
 Add this in your build.gradle
 ```groovy
     compile 'com.amitshekhar.android:rx-android-networking:0.1.0'
