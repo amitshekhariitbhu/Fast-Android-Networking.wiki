@@ -1,4 +1,4 @@
-# Using Fast Android Networking Library with [RxJava](https://github.com/ReactiveX/RxJava)
+# Using [Fast Android Networking] Library](https://github.com/amitshekhariitbhu/Fast-Android-Networking) with [RxJava](https://github.com/ReactiveX/RxJava)
 
 Add this in your build.gradle
 ```groovy
