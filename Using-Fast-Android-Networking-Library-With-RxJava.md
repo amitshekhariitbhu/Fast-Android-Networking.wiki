@@ -8,7 +8,7 @@ Then initialize it in onCreate() Method of application class :
 AndroidNetworking.initialize(getApplicationContext());
 ```
 
-### All these below examples are working and available on this repo in rx-sample-app.
+### I will try to give you a more friendly introduction to RxJava Operators, with plenty of complete code samples that you can actually compile and modify.
 
 ### Using Map Operator
 ```java
