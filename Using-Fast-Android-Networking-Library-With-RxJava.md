@@ -5,6 +5,8 @@ RxJava is used for reactive programming. In reactive programming, the consumer r
 ### The main components: observables, observers, and subscriptions
 RxJava provides Observables and Observers. Observables can send out values. Observers watch Observables by subscribing to them.
 
+<img src=https://raw.githubusercontent.com/amitshekhariitbhu/Fast-Android-Networking/master/assets/rxjavacomponent.png width=450 height=200 />
+
 Observers are notified when an Observable emits a value and when the Observable says an error has occurred. They are also notified when the Observable sends the information confirming that it no longer has any values to emit.
 
 The corresponding functions are onNext, onError, and onCompleted() from the Observer interface. An instance of Subscription represents the connection between an observer and an observable. We can call unsubscribe() on this instance to remove the connection.
@@ -58,7 +60,9 @@ This means the Observable emits two strings, one by one, which are observed by O
 * [Better Explanation of RxJava and using it in Android](https://medium.com/@kurtisnusbaum/rxandroid-basics-part-1-c0d5edcf6850#.z6ha43z02)
 * [The Complete Introduction to Reactive Programming](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 * [Introduction to ReactiveX on Android](http://x-team.com/2016/02/introduction-reactivex-android/)
+* [Crunching RxAndroid](https://medium.com/crunching-rxandroid/crunching-rxandroid-intro-c27eb6f009ea#.p2goi3ro6)
 * [Learn RxJava with examples](https://www.youtube.com/watch?v=k3D0cWyNno4)
+* [Why use RxJava in Android](http://blog.feedpresso.com/2016/01/25/why-you-should-use-rxjava-in-android-a-short-introduction-to-rxjava.html)
 
 RxJava is an Art and endless possibilities await those who can master it. So let’s start mastering it by learning how to use it with the network layer.
 
