@@ -53,6 +53,12 @@ Football
 
 This means the Observable emits two strings, one by one, which are observed by Observer.
 
+### Other highly recommended references to learn more about RxJava
+* [Good Explanation of RxJava with examples](http://blog.danlew.net/2014/09/15/grokking-rxjava-part-1/)
+* [Better Explanation of RxJava and using it in Android](https://medium.com/@kurtisnusbaum/rxandroid-basics-part-1-c0d5edcf6850#.z6ha43z02)
+* [Introduction to ReactiveX on Android](http://x-team.com/2016/02/introduction-reactivex-android/)
+* [Learn RxJava with examples](https://www.youtube.com/watch?v=k3D0cWyNno4)
+
 RxJava is an Art and endless possibilities await those who can master it. So let’s start mastering it by learning how to use it with the network layer.
 
 ### Now using RxJava with Fast Android Networking
