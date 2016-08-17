@@ -56,6 +56,7 @@ This means the Observable emits two strings, one by one, which are observed by O
 ### Other highly recommended references to learn more about RxJava
 * [Good Explanation of RxJava with examples](http://blog.danlew.net/2014/09/15/grokking-rxjava-part-1/)
 * [Better Explanation of RxJava and using it in Android](https://medium.com/@kurtisnusbaum/rxandroid-basics-part-1-c0d5edcf6850#.z6ha43z02)
+* [The Complete Introduction to Reactive Programming](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 * [Introduction to ReactiveX on Android](http://x-team.com/2016/02/introduction-reactivex-android/)
 * [Learn RxJava with examples](https://www.youtube.com/watch?v=k3D0cWyNno4)
 
