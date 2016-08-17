@@ -1,3 +1,62 @@
+## What is RxJava?
+
+RxJava is used for reactive programming. In reactive programming, the consumer reacts to the data as it comes in. Reactive programming allows for event changes to propagate to registered observers.
+
+### The main components: observables, observers, and subscriptions
+RxJava provides Observables and Observers. Observables can send out values. Observers watch Observables by subscribing to them.
+
+Observers are notified when an Observable emits a value and when the Observable says an error has occurred. They are also notified when the Observable sends the information confirming that it no longer has any values to emit.
+
+The corresponding functions are onNext, onError, and onCompleted() from the Observer interface. An instance of Subscription represents the connection between an observer and an observable. We can call unsubscribe() on this instance to remove the connection.
+
+Let’s understand this better by exploring an example:
+
+```java
+Observable<String> observable = Observable.just("Cricket", "Football");
+```
+
+This is an Observable which emits strings and it can be observed by an Observer.
+
+Let’s create an Observer:
+
+```java
+Observer<String> observer = new Observer<String>() {
+    @Override
+    public void onCompleted() {
+        
+    }
+
+    @Override
+    public void onError(Throwable e) {
+        
+    }
+
+    @Override
+    public void onNext(String response) {
+        Log.d(TAG, "response : " + response);
+    }
+};
+```
+
+Now, we have to connect both Observable and Observer with a subscription. Only then can it actually do anything:
+
+```java
+observable.subscribe(observer);
+```
+
+This will cause the following output, one line at a time:
+
+```
+Cricket
+Football
+```
+
+This means the Observable emits two strings, one by one, which are observed by Observer.
+
+RxJava is an Art and endless possibilities await those who can master it. So let’s start mastering it by learning how to use it with the network layer.
+
+### Now using RxJava with Fast Android Networking
+
 Add this in your build.gradle
 ```groovy
 compile 'com.amitshekhar.android:rx-android-networking:0.1.0'
@@ -8,7 +67,7 @@ Then initialize it in onCreate() Method of application class :
 AndroidNetworking.initialize(getApplicationContext());
 ```
 
-### I will try to give you a more friendly introduction to RxJava Operators, with plenty of complete code samples that you can actually compile and modify.
+### I will try to give you a more friendly introduction to RxJava Operators, with plenty of complete code samples that you can actually compile and modify. If you read all the examples here, you will be able to learn most of the RxJava operators.
 
 ### Using Map Operator
 ```java
@@ -624,11 +683,11 @@ public void onError(Throwable e) {
 
 ### In RxJava, you can do too many things by applying the operators (flatMap, filter, map, mapMany, zip, etc) available in RxJava.
 
-### Contact - Let's become friend
-- [Twitter](https://twitter.com/amitiitbhu)
-- [Github](https://github.com/amitshekhariitbhu)
-- [Medium](https://medium.com/@amitshekhar)
-- [Facebook](https://www.facebook.com/amit.shekhar.iitbhu)
+### Show some :heart:
+* Be sure to click the "<b>Star</b>" button in the upper right of this page. :smile:
+
+[![GitHub stars](https://img.shields.io/github/stars/amitshekhariitbhu/Fast-Android-Networking.svg?style=social&label=Star)](https://github.com/amitshekhariitbhu/Fast-Android-Networking) [![GitHub forks](https://img.shields.io/github/forks/amitshekhariitbhu/Fast-Android-Networking.svg?style=social&label=Fork)](https://github.com/amitshekhariitbhu/Fast-Android-Networking/fork)  [![GitHub followers](https://img.shields.io/github/followers/amitshekhariitbhu.svg?style=social&label=Follow)](https://github.com/amitshekhariitbhu)  
+[![Twitter Follow](https://img.shields.io/twitter/follow/amitiitbhu.svg?style=social)](https://twitter.com/amitiitbhu)
 
 ### License
 ```
