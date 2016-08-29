@@ -67,11 +67,8 @@ This means the Observable emits two strings, one by one, which are observed by O
 
 RxJava is an Art and endless possibilities await those who can master it. So let’s start mastering it by learning how to use it with the network layer.
 
-### Show some :heart:
-* Be sure to click the "<b>Star</b>" button in the upper right of this page. :smile:
-
-[![GitHub stars](https://img.shields.io/github/stars/amitshekhariitbhu/Fast-Android-Networking.svg?style=social&label=Star)](https://github.com/amitshekhariitbhu/Fast-Android-Networking) [![GitHub forks](https://img.shields.io/github/forks/amitshekhariitbhu/Fast-Android-Networking.svg?style=social&label=Fork)](https://github.com/amitshekhariitbhu/Fast-Android-Networking/fork)  [![GitHub followers](https://img.shields.io/github/followers/amitshekhariitbhu.svg?style=social&label=Follow)](https://github.com/amitshekhariitbhu)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/amitiitbhu.svg?style=social)](https://twitter.com/amitiitbhu)
+### Found this project useful :heart:
+* Support by clicking the :star: button on the upper right of this page. :v:
 
 ### Now using RxJava with Fast Android Networking
 
