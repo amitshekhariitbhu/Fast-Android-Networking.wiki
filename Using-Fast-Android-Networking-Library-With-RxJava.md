@@ -74,7 +74,7 @@ RxJava is an Art and endless possibilities await those who can master it. So let
 
 Add this in your build.gradle
 ```groovy
-compile 'com.amitshekhar.android:rx-android-networking:0.1.0'
+compile 'com.amitshekhar.android:rx-android-networking:0.2.0'
 ```
 
 Then initialize it in onCreate() Method of application class :
