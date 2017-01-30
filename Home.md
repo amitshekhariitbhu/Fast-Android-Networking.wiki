@@ -4,13 +4,13 @@
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-Android%20Networking-blue.svg?style=flat)](http://android-arsenal.com/details/1/3695)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/amitshekhariitbhu/Fast-Android-Networking/blob/master/LICENSE)
 
-<img src=https://raw.githubusercontent.com/amitshekhariitbhu/Fast-Android-Networking/master/assets/androidnetworking.png width=1000 height=91 />
+<img src=https://raw.githubusercontent.com/amitshekhariitbhu/Fast-Android-Networking/master/assets/androidnetworking.png />
 
 ### About Fast Android Networking Library
 
 Fast Android Networking Library is a powerful library for doing any type of networking in Android applications which is made on top of [OkHttp Networking Layer](http://square.github.io/okhttp/).
 
-Fast Android Networking Library takes care of each and everything. So you don't have to do anything, just make request and listen for the response.
+Fast Android Networking Library takes care of each and everything. So you don't have to do anything, just make the request and listen for the response.
 
 ### Why this library
 * Recent removal of HttpClient in Android Marshmallow(Android M) made other networking library obsolete.
