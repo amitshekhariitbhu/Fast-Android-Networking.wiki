@@ -74,7 +74,12 @@ RxJava is an Art and endless possibilities await those who can master it. So let
 
 Add this in your build.gradle
 ```groovy
-compile 'com.amitshekhar.android:rx-android-networking:0.2.0'
+compile 'com.amitshekhar.android:rx-android-networking:0.3.0'
+```
+
+For RxJava2
+```groovy
+compile 'com.amitshekhar.android:rx2-android-networking:0.0.1'
 ```
 
 Then initialize it in onCreate() Method of application class :
@@ -95,8 +100,7 @@ AndroidNetworking.initialize(getApplicationContext());
 RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAnUser/{userId}")
                 .addPathParameter("userId", "1")
                 .build()
-                .getParseObservable(new TypeToken<ApiUser>() {
-                })
+                .getObjectObservable(ApiUser.class)
                 .subscribeOn(Schedulers.io())
                 .observeOn(AndroidSchedulers.mainThread())
                 .map(new Func1<ApiUser, User>() { // takes ApiUser and returns User
@@ -140,8 +144,7 @@ RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAnUser/{user
 private Observable<List<User>> getCricketFansObservable() {
     return RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAllCricketFans")
             .build()
-            .getParseObservable(new TypeToken<List<User>>() {
-            });
+            .getObjectListObservable(User.class);
 }
 
 /*
@@ -150,8 +153,7 @@ private Observable<List<User>> getCricketFansObservable() {
 private Observable<List<User>> getFootballFansObservable() {
     return RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAllFootballFans")
             .build()
-            .getParseObservable(new TypeToken<List<User>>() {
-            });
+            .getObjectListObservable(User.class);
 }
 
 /*
@@ -215,8 +217,7 @@ private Observable<List<User>> getAllMyFriendsObservable() {
    return RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAllFriends/{userId}")
            .addPathParameter("userId", "1")
            .build()
-           .getParseObservable(new TypeToken<List<User>>() {
-           });
+           .getObjectListObservable(User.class);
 }
 
 /*
@@ -275,7 +276,7 @@ private Observable<List<User>> getUserListObservable() {
             .addPathParameter("pageNumber", "0")
             .addQueryParameter("limit", "10")
             .build()
-            .getParseObservable(new TypeToken<List<User>>() {});
+            .getObjectListObservable(User.class);
 }
 
 getUserListObservable()
@@ -323,7 +324,7 @@ private Observable<List<User>> getUserListObservable() {
             .addPathParameter("pageNumber", "0")
             .addQueryParameter("limit", "10")
             .build()
-            .getParseObservable(new TypeToken<List<User>>() {});
+            .getObjectListObservable(User.class);
 }
 
 /*
@@ -333,7 +334,7 @@ private Observable<UserDetail> getUserDetailObservable(long userId) {
     return RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAnUserDetail/{userId}")
             .addPathParameter("userId", String.valueOf(userId))
             .build()
-            .getParseObservable(new TypeToken<UserDetail>() {});
+            .getObjectObservable(UserDetail.class);
 }
 
 /*
@@ -623,7 +624,7 @@ RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAllUsers/{pa
                 .addPathParameter("pageNumber", "0")
                 .addQueryParameter("limit", "3")
                 .build()
-                .getParseObservable(new TypeToken<List<User>>() {})
+                .getObjectListObservable(User.class)
                 .subscribeOn(Schedulers.io())
                 .observeOn(AndroidSchedulers.mainThread())
                 .subscribe(new Observer<List<User>>() {
@@ -650,7 +651,7 @@ RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAllUsers/{pa
 RxAndroidNetworking.get("https://fierce-cove-29863.herokuapp.com/getAnUser/{userId}")
                 .addPathParameter("userId", "1")
                 .build()
-                .getParseObservable(new TypeToken<User>() {})
+                .getObjectObservable(User.class)
                 .subscribeOn(Schedulers.io())
                 .observeOn(AndroidSchedulers.mainThread())
                 .subscribe(new Observer<User>() {
@@ -686,6 +687,8 @@ public void onError(Throwable e) {
                 Log.d(TAG, "onError errorCode : " + anError.getErrorCode());
                 Log.d(TAG, "onError errorBody : " + anError.getErrorBody());
                 Log.d(TAG, "onError errorDetail : " + anError.getErrorDetail());
+                // get parsed error object (If ApiError is your class)
+                ApiError apiError = error.getErrorAsObject(ApiError.class);
             } else {
                 // error.getErrorDetail() : connectionError, parseError, requestCancelledError
                 Log.d(TAG, "onError errorDetail : " + anError.getErrorDetail());
