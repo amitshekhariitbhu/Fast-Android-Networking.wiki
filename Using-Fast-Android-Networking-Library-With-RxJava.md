@@ -81,6 +81,7 @@ For RxJava2
 ```groovy
 compile 'com.amitshekhar.android:rx2-android-networking:0.0.1'
 ```
+### RxJava2 Support, [check here](https://amitshekhariitbhu.github.io/Fast-Android-Networking/rxjava2_support.html).
 
 Then initialize it in onCreate() Method of application class :
 ```java
