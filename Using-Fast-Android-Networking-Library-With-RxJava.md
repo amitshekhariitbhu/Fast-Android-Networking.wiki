@@ -74,12 +74,12 @@ RxJava is an Art and endless possibilities await those who can master it. So let
 
 Add this in your build.gradle
 ```groovy
-compile 'com.amitshekhar.android:rx-android-networking:0.3.0'
+compile 'com.amitshekhar.android:rx-android-networking:1.0.0'
 ```
 
 For RxJava2
 ```groovy
-compile 'com.amitshekhar.android:rx2-android-networking:0.0.1'
+compile 'com.amitshekhar.android:rx2-android-networking:1.0.0'
 ```
 ### RxJava2 Support, [check here](https://amitshekhariitbhu.github.io/Fast-Android-Networking/rxjava2_support.html).
 
